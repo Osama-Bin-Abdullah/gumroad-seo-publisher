@@ -10,5 +10,14 @@
   "homepage": "https://github.com/Osama-Bin-Abdullah/gumroad-seo-publisher",
   "repository": "https://github.com/Osama-Bin-Abdullah/gumroad-seo-publisher",
   "license": "SEE LICENSE IN LICENSE",
-  "keywords": ["gumroad", "seo", "copywriting", "digital-products", "product-listing"]
+  "keywords": [
+    "gumroad",
+    "seo",
+    "copywriting",
+    "digital-products",
+    "product-listing"
+  ],
+  "privacyPolicyUrl": "https://github.com/Osama-Bin-Abdullah/gumroad-seo-publisher/blob/main/plugin/PRIVACY.md",
+  "supportUrl": "https://github.com/Osama-Bin-Abdullah/gumroad-seo-publisher/issues",
+  "documentationUrl": "https://github.com/Osama-Bin-Abdullah/gumroad-seo-publisher/blob/main/plugin/README.md"
 }
