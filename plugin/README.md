@@ -17,7 +17,7 @@ It cannot promise rankings or sales.
 ## Set up
 
 1. Add this plugin in Claude and make sure it is switched on.
-2. To create drafts, connect Gumroad in Claude's connector settings and sign in. You can also add it as a custom connector with the address `https://gumroad.com/claude/v1/mcp`.
+2. To create drafts, connect Gumroad in Claude's connector settings and sign in. If it isn't listed there, Gumroad's help center explains how to connect it.
 3. Start a chat and describe your product.
 
 Without the Gumroad connector you still get the full listing to copy and paste.
@@ -33,7 +33,7 @@ A full sample is in `skills/gumroad-seo-publisher/EXAMPLES.md`.
 
 ## What it runs, sends and reads
 
-- The plugin is written instructions only. It contains no code, hooks, servers or tracking.
+- The plugin is written instructions only. It contains no programs and no tracking.
 - It does not collect or store any data, and the author receives nothing from your chats or store.
 - If you connected Gumroad, Claude uses that connector to read your account status and product list, search public Gumroad products, and create, edit or publish the product you approve. Gumroad handles that data under its own privacy policy.
 - Payments and buyers are handled by Gumroad. The plugin does not move money.
