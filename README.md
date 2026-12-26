@@ -1,6 +1,8 @@
-# Gumroad SEO Publisher for Claude
+# Gumroad SEO Publisher: a Claude skill that works with Gumroad MCP
 
-Give Claude one messy sentence about your product. Get back a complete Gumroad listing, then have it created as a draft in your store.
+Give Claude one messy sentence about your digital product. Get back a complete, SEO-ready Gumroad listing, then have it saved as a draft in your store through the Gumroad MCP connector.
+
+**Now in Claude's plugin directory.** In Claude, open **Plugins** and search for "Gumroad". Look for **SEO Publisher for Gumroad (unofficial)**.
 
 ## What it does
 
@@ -22,17 +24,21 @@ No tool can promise rankings or sales. This one gets the basics right every time
 
 ## Set up in 3 steps
 
-### 1. Connect Gumroad to Claude
+### 1. Connect Gumroad MCP to Claude
 
 1. In Claude, open **Settings > Connectors > Add custom connector**.
 2. Paste `https://gumroad.com/claude/v1/mcp`
 3. Sign in to Gumroad and approve access.
 
-You may also find Gumroad in Claude's connector directory. Menu names and custom connector access can vary by plan and organization.
+Gumroad's own guide is at [gumroad.com/claude](https://gumroad.com/claude). Menu names and custom connector access can vary by plan and organization.
 
 ### 2. Add the skill
 
-**As a skill (recommended)**
+**From the plugin directory (easiest)**
+
+In Claude, open **Plugins**, search for "Gumroad" and add **SEO Publisher for Gumroad (unofficial)**.
+
+**As a skill**
 
 1. Download [`gumroad-seo-publisher.zip`](gumroad-seo-publisher.zip) from this page. Open it, then choose **Download raw file**. Don't unzip it.
 2. In Claude, open **Plugins > Add > Upload plugin** and choose the ZIP. If you see **Customize > Skills** instead, choose **+ > Create skill > Upload a skill**.
@@ -79,4 +85,4 @@ Yes. Write to it in your language, or tell it which language to use.
 
 Free to use for yourself, your business and your clients. Please don't resell or redistribute it. See [LICENSE.md](LICENSE.md).
 
-This is an independent community skill. It is not made or endorsed by Gumroad or Anthropic.
+This is an independent community skill. It is not made or endorsed by Gumroad or Anthropic, and it is not the Gumroad MCP connector itself.
