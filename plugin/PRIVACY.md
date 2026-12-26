@@ -8,4 +8,4 @@ Last updated: 26 December 2026
 
 **Storage and retention.** The plugin stores nothing, so there is nothing for the author to keep or delete. To stop access, disconnect Gumroad in Claude or remove the plugin.
 
-**Questions.** Open an issue at https://github.com/Osama-Bin-Abdullah/gumroad-seo-publisher/issues. Please don't post personal details there, because issues are public.
+**Questions.** Open an issue on this plugin's GitHub page. Please don't post personal details there, because issues are public.

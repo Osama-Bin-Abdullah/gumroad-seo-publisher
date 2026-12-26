@@ -1,8 +1,8 @@
 # SEO Publisher for Gumroad (unofficial)
 
-Give Claude one messy sentence about your digital product. Get back a complete Gumroad listing, then have it created as a draft in your store.
+Gumroad SEO for people who sell digital products. Give Claude one messy sentence about your product and get back a complete Gumroad listing. With the Gumroad MCP connector, Claude can then save it as a draft in your store.
 
-This is an independent community plugin. It is not made or endorsed by Gumroad or Anthropic.
+This is an independent community plugin. It is not made or endorsed by Gumroad or Anthropic, and it is not the Gumroad MCP connector itself.
 
 ## What it does
 
@@ -17,7 +17,7 @@ It cannot promise rankings or sales.
 ## Set up
 
 1. Make sure this plugin is switched on in Claude.
-2. To create drafts, connect Gumroad in Claude's connector settings and sign in. If it isn't listed there, Gumroad's help center explains how to connect it.
+2. To create drafts, connect Gumroad in Claude's connector settings and sign in. If it isn't listed there, follow Gumroad's own guide: [Gumroad MCP for Claude](https://gumroad.com/claude).
 3. Start a chat and describe your product.
 
 Without the Gumroad connector you still get the full listing to copy and paste.
