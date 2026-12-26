@@ -17,7 +17,7 @@ It cannot promise rankings or sales.
 ## Set up
 
 1. Make sure this plugin is switched on in Claude.
-2. To create drafts, connect Gumroad in Claude's connector settings and sign in. If it isn't listed there, follow Gumroad's own guide: [Gumroad MCP for Claude](https://gumroad.com/claude).
+2. To create drafts, connect Gumroad in Claude's connector settings and sign in. If it isn't listed there, look for the "Gumroad MCP for Claude" guide on Gumroad's website.
 3. Start a chat and describe your product.
 
 Without the Gumroad connector you still get the full listing to copy and paste.
