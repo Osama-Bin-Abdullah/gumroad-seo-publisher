@@ -1,8 +1,8 @@
 {
   "name": "gumroad-seo-publisher",
   "displayName": "SEO Publisher for Gumroad (unofficial)",
-  "version": "1.0.2",
-  "description": "Turn a one-line product idea into a complete Gumroad listing, then create it as an unpublished draft in your store after you approve it.",
+  "version": "1.0.3",
+  "description": "Gumroad SEO for creators who sell digital products. Turn a one-line idea into a full product listing with title, description, tags and price. Works with the Gumroad MCP connector to save it as an unpublished draft after you approve.",
   "author": {
     "name": "Osama-Bin-Abdullah",
     "url": "https://github.com/Osama-Bin-Abdullah"
@@ -12,6 +12,8 @@
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "gumroad",
+    "gumroad-mcp",
+    "gumroad-seo",
     "seo",
     "copywriting",
     "digital-products",
