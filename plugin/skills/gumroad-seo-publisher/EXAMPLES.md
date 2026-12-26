@@ -113,8 +113,8 @@ Want me to create "Notion Client Tracker for Designers — Spot Unpaid Invoices"
 
 **Claude:** Your draft is saved at $19 with the `notion-client-tracker` URL, category and 5 tags. It is **not live yet**.
 
-1. **Upload your downloadable files.** Add the PDF guide and your Notion duplicate link. If you paste the Notion link here, I can add it for you.
+1. **Upload the files buyers receive.** Add the PDF guide and your Notion duplicate link. If you paste the Notion link here, I can add it for you.
 2. **Upload your cover (1280×720px) and thumbnail (600×600px).**
 3. **Confirm your Discover category and 5 tags** on the Share tab, and choose the button text.
 
-Once your files are uploaded, say "Publish Notion Client Tracker" and I will set it live via Gumroad MCP.
+Once your files are uploaded, say "Publish Notion Client Tracker" and I will set it live in Gumroad.

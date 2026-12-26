@@ -23,7 +23,7 @@ Look for Gumroad connector tools in this chat, including tools that must be sear
 - **Connected:** continue. Do not change anything in the store yet.
 - **Not connected:** still write the full listing. Skip Step 4 and end with this line:
 
-> To send listings straight to your store, connect Gumroad: Settings > Connectors > Add custom connector > `https://gumroad.com/claude/v1/mcp`
+> To send listings straight to your store, connect Gumroad in Claude's connector settings. If it isn't listed there, Gumroad's help center explains how to connect it.
 
 Also tell the seller to copy the formatted description from the chat, not raw Markdown symbols, when pasting into Gumroad.
 
@@ -46,7 +46,7 @@ Without market data, use these starting points:
 | Ebook or guide | PDF + EPUB | $15 to $29 |
 | Template bundle or system | Links + PDF guide | $29 to $79 |
 | Design assets, presets, fonts | ZIP | $12 to $49 |
-| Code, plugin, UI kit | ZIP + README | $29 to $99 |
+| UI kit or website theme | ZIP + setup guide | $29 to $99 |
 | Video course | MP4 + PDF workbook | $49 to $199 |
 
 Ask one question only if you cannot tell what the product is.
@@ -132,7 +132,7 @@ If a call fails, say what failed and what did save. Never create a second copy t
 
 Confirm the draft name, price and URL, and state that it is **not live**. Then give this checklist:
 
-1. **Upload your downloadable files.**
+1. **Upload the files buyers receive.**
 2. **Upload your cover (1280×720px) and thumbnail (600×600px).**
 3. **Confirm your Discover category and 5 tags** on the Share tab, and choose the button text.
 
@@ -146,9 +146,9 @@ If `selling_status` lists anything missing, such as a confirmed email or payout 
 
 Finish with:
 
-> Once your files are uploaded, say "Publish [Product Name]" and I will set it live via Gumroad MCP.
+> Once your files are uploaded, say "Publish [Product Name]" and I will set it live in Gumroad.
 
-## Step 5: Publish on command
+## Step 5: Publish on request
 
 Run this only when the seller says "Publish [Product Name]" or clearly asks for that product to go live.
 
