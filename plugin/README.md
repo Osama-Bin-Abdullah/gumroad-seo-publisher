@@ -16,7 +16,7 @@ It cannot promise rankings or sales.
 
 ## Set up
 
-1. Add this plugin in Claude and make sure it is switched on.
+1. Make sure this plugin is switched on in Claude.
 2. To create drafts, connect Gumroad in Claude's connector settings and sign in. If it isn't listed there, Gumroad's help center explains how to connect it.
 3. Start a chat and describe your product.
 
