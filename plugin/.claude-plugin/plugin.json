@@ -1,0 +1,14 @@
+{
+  "name": "gumroad-seo-publisher",
+  "displayName": "SEO Publisher for Gumroad (unofficial)",
+  "version": "1.0.0",
+  "description": "Turn a one-line product idea into a complete Gumroad listing, then create it as an unpublished draft in your store after you approve it.",
+  "author": {
+    "name": "Osama-Bin-Abdullah",
+    "url": "https://github.com/Osama-Bin-Abdullah"
+  },
+  "homepage": "https://github.com/Osama-Bin-Abdullah/gumroad-seo-publisher",
+  "repository": "https://github.com/Osama-Bin-Abdullah/gumroad-seo-publisher",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["gumroad", "seo", "copywriting", "digital-products", "product-listing"]
+}
