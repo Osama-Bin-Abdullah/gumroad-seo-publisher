@@ -1,7 +1,7 @@
 {
   "name": "gumroad-seo-publisher",
   "displayName": "SEO Publisher for Gumroad (unofficial)",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Gumroad SEO for creators who sell digital products. Turn a one-line idea into a full product listing with title, description, tags and price. Works with the Gumroad MCP connector to save it as an unpublished draft after you approve.",
   "author": {
     "name": "Osama-Bin-Abdullah",
