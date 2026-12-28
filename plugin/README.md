@@ -31,6 +31,23 @@ Without the Gumroad connector you still get the full listing to copy and paste.
 
 A full sample is in `skills/gumroad-seo-publisher/EXAMPLES.md`.
 
+## Free and paid versions
+
+This plugin is free and complete for writing one listing at a time. If you want help with your whole store, there is also a paid skill, **Growth Pro for Gumroad (unofficial)**.
+
+| | This free version | Growth Pro (paid) |
+|---|---|---|
+| Write one full listing | Yes | Yes |
+| Save it as a draft in Gumroad | Yes | Yes |
+| Score your whole store out of 100 | No | Yes |
+| Compare 10 or more similar products | One basic search | Yes |
+| Bundles, price tiers and discount codes | No | Yes |
+| Up to 10 listings in one batch | No | Yes |
+| 14-day launch plan with 3 emails | No | Yes |
+| Review your views and sales | No | Yes |
+
+[See Growth Pro for Gumroad on Agensi](https://www.agensi.io/skills/growth-pro-for-gumroad-unofficial). It is a separate paid product by the same author, sold outside Claude's directory. You don't need it: this free version works fully on its own.
+
 ## What it runs, sends and reads
 
 - The plugin is written instructions only. It contains no programs and no tracking.
