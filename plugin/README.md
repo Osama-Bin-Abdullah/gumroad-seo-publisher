@@ -46,7 +46,7 @@ This plugin is free and complete for writing one listing at a time. If you want 
 | 14-day launch plan with 3 emails | No | Yes |
 | Review your views and sales | No | Yes |
 
-[See Growth Pro for Gumroad on Agensi](https://www.agensi.io/skills/growth-pro-for-gumroad-unofficial). It is a separate paid product by the same author, sold outside Claude's directory. You don't need it: this free version works fully on its own.
+Growth Pro is a separate paid product by the same author, sold on Agensi, outside Claude's directory. You don't need it: this free version works fully on its own.
 
 ## What it runs, sends and reads
 
