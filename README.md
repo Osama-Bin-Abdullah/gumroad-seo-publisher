@@ -1,5 +1,7 @@
 # Gumroad SEO Publisher: a Claude skill that works with Gumroad MCP
 
+[![M8ven Verified Publisher](https://m8ven.ai/badge/mcp/osama-bin-abdullah/gumroad-seo-publisher?variant=verified)](https://m8ven.ai/mcp/osama-bin-abdullah/gumroad-seo-publisher?s=readme)
+
 Give Claude one messy sentence about your digital product. Get back a complete, SEO-ready Gumroad listing, then have it saved as a draft in your store through the Gumroad MCP connector.
 
 **Now in Claude's plugin directory.** In Claude, open **Plugins** and search for "Gumroad". Look for **SEO Publisher for Gumroad (unofficial)**.
